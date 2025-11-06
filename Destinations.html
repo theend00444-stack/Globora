@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Globora Flights</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet"  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    
+</head>
+<body class="flights-page">
+  <!-- === Навигация === -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <div class="nav-left">
+        <a href="index.html" class="nav-logo">
+          <img src="assets/img/earth.png" alt="Logo" class="logo-img" />
+          <span class="logo-text">Globora Travel</span>
+        </a>
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="Destinations.html">Destinations</a></li>
+        <li><a href="Tours.html">Tours</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="nav-controls">
+        <button class="lang-btn">EN</button>
+        <a href="book.html" class="nav-cta">Book Now</a>
+        <button class="nav-toggle" aria-label="Open menu">
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- === Главная сцена === -->
+  <section class="fly-scene">
+    <!-- Левая сторона -->
+    <div class="side left">
+      <img src="assets/img/marsei.jpg" alt="Travel left 1" class="fly-card" />
+      <img src="assets/img/ph1.png" alt="Travel left 2" class="fly-card" />
+      <img src="assets/img/ph12.jpg" alt="Travel left 3" class="fly-card" />
+      <img src="assets/img/photo_2025-10-29_10-13-28.jpg" alt="Travel left 4" class="fly-card" />
+      <img src="assets/img/ph8.jpg" alt="Travel left 5" class="fly-card" />
+    </div>
+
+    <!-- Центр -->
+    <div class="center-content">
+      <header class="flights-hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <h1>Find Your Next Adventure <span>in the Sky</span></h1>
+          <p>Plan, compare, and fly anywhere with Globora </p>
+        </div>
+      </header>
+
+      <!-- Поиск рейсов -->
+      <section class="search-section">
+        <h2>Book Your Flight</h2>
+        <form class="flight-search-form" id="flightForm">
+          <div class="field">
+            <label>From</label>
+            <input
+              type="text"
+              id="fromCity"
+              placeholder="City of departure"
+              required
+            />
+          </div>
+          <div class="field">
+            <label>To</label>
+            <input type="text" id="toCity" placeholder="Destination" required />
+          </div>
+          <div class="field">
+            <label>Departure</label>
+            <input type="date" id="departDate" required />
+          </div>
+          <div class="field">
+            <label>Return</label>
+            <input type="date" id="returnDate" />
+          </div>
+          <button type="submit" class="btn-search">Search Flights</button>
+        </form>
+      </section>
+    </div>
+
+    <!-- Правая сторона -->
+    <div class="side right">
+      <img src="assets/img/ph11.jpeg" alt="Travel right 1" class="fly-card" />
+      <img src="assets/img/ph10.jpg" alt="Travel right 2" class="fly-card" />
+      <img src="assets/img/Barcelona-nottomiss-beaches-01-INT.jpg" alt="Travel right 3" class="fly-card" />
+      <img src="assets/img/venice.jpg" alt="Travel right 4" class="fly-card" />
+      <img src="assets/img/parij lomener.jpg" alt="Travel right 5" class="fly-card" />
+    </div>
+  </section>
+
+  <!-- === Результаты === -->
+  <section class="flights-results" id="flightsResults">
+    <h3>Available Flights</h3>
+    <div class="results-grid" id="resultsGrid">
+      <!-- JS вставит карточки -->
+    </div>
+  </section>
+
+ <footer class="globora-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+     
+      <h3>Globora  <img src="assets/img/earth.png" alt="Globora Logo" class="footer-logo"></h3>
+      <p>Explore. Connect. Experience the world.</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="#catalog">Destinations</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Contact</h4>
+      <p>Email: <a href="mailto:support@globora.com">support@globora.com</a></p>
+      <p>Phone: <a href="tel:+1234567890">+998 (88) 099-14-44</a></p>
+      <div class="socials">
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-telegram"></i></a>
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 <span>Globora</span>. Crafted with 💚 for curious travelers.</p>
+  </div>
+</footer>
+
+
+  <script src="assets/js/flights.js"></script>
+</body>
+</html>

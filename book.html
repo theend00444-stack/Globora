@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Book Now — Globora Travel</title>
+  <meta name="description" content="Book hotels, rooms and extras with Globora Travel. Fast booking and instant summary." />
+  <link rel="stylesheet" href="style.css" />
+  <!-- optional icon -->
+  <link rel="icon" href="assets/img/favicon.png" />
+  <link rel="stylesheet"  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    
+</head>
+<body>
+  <!-- reuse nav (same as other pages) -->
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <div class="nav-left">
+        <a href="index.html" class="nav-logo"><img src="assets/img/earth.png" alt="" class="logo-img" /><span class="logo-text">Globora Travel</span></a>
+      </div>
+      <ul class="nav-links">
+        <li><a href="Destinations.html">Destinations</a></li>
+        <li><a href="Tours.html">Tours</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-controls">
+        <button class="lang-btn">EN</button>
+        <a href="book.html" class="nav-cta">Book Now</a>
+        <button class="nav-toggle" aria-label="Open menu"><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span></button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="glt-hero contact-hero">
+    <div class="glt-wrap">
+      <h1>Book Now</h1>
+      <p>Search hotels, choose rooms & extras, preview price and submit a booking request.</p>
+    </div>
+  </header>
+
+  <!-- MAIN BOOKING SECTION -->
+  <main class="glt-container" id="main">
+    <section class="booking-grid">
+      <!-- LEFT: search & selection -->
+      <div class="booking-left">
+        <div class="panel search-panel">
+          <h2>Search & Select</h2>
+
+          <form id="searchForm" class="search-form" novalidate>
+            <!-- Honeypot -->
+            <input type="text" name="website" style="display:none" tabindex="-1" autocomplete="off">
+
+            <div class="field-inline">
+              <div class="field">
+                <label for="city">Destination / City</label>
+                <input id="city" name="city" type="text" placeholder="e.g. New York" required />
+              </div>
+
+              <div class="field">
+                <label for="hotelSelect">Hotel</label>
+                <select id="hotelSelect" name="hotel">
+                  <!-- populated by JS -->
+                </select>
+              </div>
+            </div>
+
+            <div class="field-inline">
+              <div class="field">
+                <label for="checkin">Check-in</label>
+                <input id="checkin" name="checkin" type="date" required />
+              </div>
+              <div class="field">
+                <label for="checkout">Check-out</label>
+                <input id="checkout" name="checkout" type="date" required />
+              </div>
+            </div>
+
+            <div class="field-inline">
+              <div class="field">
+                <label for="rooms">Rooms</label>
+                <input id="rooms" name="rooms" type="number" min="1" value="1" />
+              </div>
+              <div class="field">
+                <label for="guests">Guests</label>
+                <input id="guests" name="guests" type="number" min="1" value="2" />
+              </div>
+            </div>
+
+            <div class="field">
+              <label>Extras</label>
+              <div class="extras">
+                <label><input type="checkbox" name="breakfast" /> Breakfast (+$15/day)</label>
+                <label><input type="checkbox" name="airport" /> Airport pickup (+$40)</label>
+                <label><input type="checkbox" name="tour" /> City tour (+$60)</label>
+              </div>
+            </div>
+
+            <div style="display:flex;gap:10px;align-items:center;margin-top:12px;">
+              <button id="searchBtn" class="btn-search" type="submit">Search Rooms</button>
+              <div id="searchStatus" class="contact-status" aria-live="polite"></div>
+            </div>
+          </form>
+        </div>
+
+        <!-- Available rooms list -->
+        <div class="panel results-panel" id="resultsPanel" aria-live="polite">
+          <h3>Available Rooms</h3>
+          <div id="roomsList">
+            <!-- populated by JS -->
+            <p class="muted">Search for dates & hotel to see available rooms.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT: booking summary & checkout -->
+      <aside class="booking-right">
+        <div class="panel summary-panel">
+          <h2>Booking Summary</h2>
+          <div id="summary">
+            <p class="muted">No selection yet.</p>
+          </div>
+
+          <div class="panel book-form" id="checkoutPanel" style="display:none">
+            <h3>Guest Details</h3>
+            <form id="bookingForm" novalidate>
+              <!-- Honeypot again -->
+              <input type="text" name="hp2" style="display:none" tabindex="-1" autocomplete="off">
+              <div class="field">
+                <label for="fullname">Full name</label>
+                <input id="fullname" name="fullname" type="text" required />
+              </div>
+              <div class="field">
+                <label for="emailBooking">Email</label>
+                <input id="emailBooking" name="email" type="email" required />
+              </div>
+              <div class="field">
+                <label for="phoneBooking">Phone</label>
+                <input id="phoneBooking" name="phone" type="tel" />
+              </div>
+
+              <label class="consent">
+                <input id="consent" type="checkbox" required /> I agree to the <a href="/privacy.html">Privacy Policy</a>.
+              </label>
+
+              <div style="display:flex;gap:10px;margin-top:12px;align-items:center;">
+                <button id="confirmBtn" class="btn-search" type="submit">Confirm Booking</button>
+                <div id="bookingStatus" class="contact-status" aria-live="polite"></div>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <div class="panel price-panel">
+          <h3>Price Breakdown</h3>
+          <ul id="priceBreakdown" class="price-list">
+            <li class="muted">No price yet.</li>
+          </ul>
+          <div class="total-row">
+            <strong>Total:</strong>
+            <span id="priceTotal">—</span>
+          </div>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <!-- Confirmation modal -->
+  <div id="confirmModal" class="modal" aria-hidden="true">
+    <div class="modal-inner">
+      <h3>Booking Request Sent</h3>
+      <p id="modalText">Thank you — your booking request has been submitted. We will contact you shortly.</p>
+      <button id="modalClose" class="btn-search">Close</button>
+    </div>
+  </div>
+<footer class="globora-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+     
+      <h3>Globora  <img src="assets/img/earth.png" alt="Globora Logo" class="footer-logo"></h3>
+      <p>Explore. Connect. Experience the world.</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="#catalog">Destinations</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Contact</h4>
+      <p>Email: <a href="mailto:support@globora.com">support@globora.com</a></p>
+      <p>Phone: <a href="tel:+1234567890">+998 (88) 099-14-44</a></p>
+      <div class="socials">
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-telegram"></i></a>
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 <span>Globora</span>. Crafted with 💚 for curious travelers.</p>
+  </div>
+</footer>
+
+  <script src="assets/js/book.js"></script>
+</body>
+</html>

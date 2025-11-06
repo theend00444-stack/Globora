@@ -1,0 +1,938 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    
+
+</head>
+<body>
+    
+<nav class="nav">
+  <div class="nav-inner">
+
+    <!-- ЛОГО -->
+    <div class="nav-left">
+      <a href="index.html" class="nav-logo">
+        <img src="assets/img/earth.png" alt="Logo" class="logo-img">
+        <span class="logo-text">Globora Travel</span>
+      </a>
+    </div>
+
+    <!-- МЕНЮ -->
+    <ul class="nav-links">
+
+      <li><a href="Destinations.html">Destinations</a></li>
+      <li><a href="Tours.html">Tours</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+    <!-- ПРАВАЯ ЧАСТЬ -->
+    <div class="nav-controls">
+      <button class="lang-btn">EN</button>
+      <a href="signIn.html" class="nav-register">Sign In</a>
+       <button id="logoutBtn" class="nav-register" style="background: none;" > Log Out</button>
+      <a href="book.html" class="nav-cta">Book Now</a>
+
+      <!-- Mobile toggle -->
+      <button class="nav-toggle" aria-label="Open menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<header class="globora-hero">
+  <div class="globora-decor">
+    <!-- Optional: globe SVG or decorative animation -->
+  </div>
+
+  <div class="globora-container">
+    <div class="globora-hero__content">
+      <h1 class="globora-hero__title">Discover the World with <br> <span>Globora</span> <img src="assets/img/earth.png" alt="Planet Earth" class="real-globe"></h1>
+      <p class="globora-hero__subtitle">Your journey. Our world.</p>
+
+      
+
+
+      <div class="globora-hero__actions">
+        <a class="btn-primary" href="#tours">Explore Tours</a>
+        <a class="btn-ghost" href="#about">About Globora</a>
+      </div>
+
+      <div class="globora-chips">
+        <span class="globora-chip">Worldwide routes</span>
+        <span class="globora-chip">Fully customizable</span>
+        <span class="globora-chip">24/7 support</span>
+      </div>
+    </div>  
+
+
+   <div class="globora-hero__visual">
+  <div class="globe-wrapper">
+    
+    <div class="orbit orbit1"></div>
+    <div class="orbit orbit2"></div>
+    <div class="orbit orbit3"></div>
+  </div>
+ 
+</div>
+  
+  </div>
+</header>
+  <!-- CAROUSEL: обёрнут в контейнер .carousel-wrapper и получил animate-slide-up с задержкой -->
+ 
+   
+<div class="catalog-wrap" id="catalog">
+  <div class="catalog-head">
+   <div>
+  <h2>Popular Travel Destinations</h2>
+  <div style="color: white !important;" class="catalog-caption">Choose a country to explore its cities and hotels</div>
+</div>
+
+    <div class="filters">
+      <div class="controls" style="margin-left:auto">
+        <div class="mini-search" role="search" aria-label="Search hotels">
+         <img src="assets/img/search-interface-symbol.png" alt="">
+          <input id="catalogSearch" placeholder="Search (city, hotel)...">
+        </div>
+      </div>
+    </div>
+  </div>
+      <button class="country-btn active" data-country="all">All</button>
+      <button class="country-btn" data-country="france">France</button>
+      <button class="country-btn" data-country="italy">Italy</button>
+      <button class="country-btn" data-country="spain">Spain</button>
+      <button class="country-btn" data-country="japan">Japan</button>
+      <button class="country-btn" data-country="usa">USA</button>
+      <button class="country-btn" data-country="turkey">Turkey</button>
+      <button class="country-btn" data-country="uzbekistan">Uzbekistan</button>
+
+      
+  
+ <div id="catalogGrid" class="cards-grid" role="list" aria-live="polite">
+  <!-- FRANCE (5) -->
+  <article class="gl-theme-card fade-up" data-country="france" data-title="Paris — Hôtel Lumière" style="--d:20ms">
+    <div class="gl-card-visual" style="background-image:url('assets/img/parij\ lomener.jpg')"><div class="gl-card-tag">France</div></div>
+    <div class="gl-card-body">
+      <div class="gl-left">
+        <h4 class="gl-title">Paris — Hôtel Lumière</h4><p class="gl-sub">Central Paris, 5 min to Louvre</p>
+        <div class="gl-rating"><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">☆</span><span class="gl-rating-count">(4.0)</span></div>
+        <div class="gl-sub">From <strong style="color:var(--accent)">€129</strong> / night</div>
+      </div>
+      <div class="gl-actions"><a href="Tours.html"><button class="gl-btn ghost">Details</button></a><button class="gl-btn-primary">Book</button></div>
+    </div>
+  </article>
+
+  <article class="gl-theme-card fade-up" data-country="france" data-title="Nice — SeaView Hotel" style="--d:60ms">
+    <div class="gl-card-visual" style="background-image:url('https://a0.muscache.com/im/pictures/c23c0717-a583-4615-9b5d-f7de182e1949.jpg?im_w=720')"><div class="gl-card-tag">France</div></div>
+    <div class="gl-card-body">
+      <div class="gl-left">
+        <h4 class="gl-title">Nice — SeaView Hotel</h4><p class="gl-sub">Promenade des Anglais</p>
+        <div class="gl-rating"><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-rating-count">(5.0)</span></div>
+        <div class="gl-sub">From <strong style="color:var(--accent)">€145</strong> / night</div>
+      </div>
+            <div class="gl-actions"><a href="Tours.html"><button class="gl-btn ghost">Details</button></a><button class="gl-btn-primary">Book</button></div>
+    </div>
+  </article>
+
+  <article class="gl-theme-card fade-up" data-country="france" data-title="Bordeaux — Vineyard Inn" style="--d:100ms">
+    <div class="gl-card-visual" style="background-image:url('https://www.thehotelguru.com/_images/5f/c0/5fc08bfca16e69297072cdf047da5ff2/s1654x900.jpg')"><div class="gl-card-tag">France</div></div>
+    <div class="gl-card-body">
+      <div class="gl-left">
+        <h4 class="gl-title">Bordeaux — Vineyard Inn</h4><p class="gl-sub">Near famous wineries</p>
+        <div class="gl-rating"><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">☆</span><span class="gl-star">☆</span><span class="gl-rating-count">(3.2)</span></div>
+        <div class="gl-sub">From <strong style="color:var(--accent)">€90</strong> / night</div>
+      </div>
+           <div class="gl-actions"><a href="Tours.html"><button class="gl-btn ghost">Details</button></a><button class="gl-btn-primary">Book</button></div>
+    </div>
+  </article>
+
+  <article class="gl-theme-card fade-up" data-country="france" data-title="Lyon — River Boutique" style="--d:140ms">
+    <div class="gl-card-visual" style="background-image:url('assets/img/lyon.jpg')"><div class="gl-card-tag">France</div></div>
+    <div class="gl-card-body">
+      <div class="gl-left">
+        <h4 class="gl-title">Lyon — River Boutique</h4><p class="gl-sub">Rhone river views</p>
+        <div class="gl-rating"><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">☆</span><span class="gl-star">☆</span><span class="gl-rating-count">(3.7)</span></div>
+        <div class="gl-sub">From <strong style="color:var(--accent)">€78</strong> / night</div>
+      </div>
+      <div class="gl-actions"><a href="Tours.html"><button class="gl-btn ghost">Details</button></a><button class="gl-btn-primary">Book</button></div>
+    </div>
+  </article>
+
+  <article class="gl-theme-card fade-up" data-country="france" data-title="Marseille — Old Port Hotel" style="--d:180ms">
+    <div class="gl-card-visual" style="background-image:url('assets/img/marsei.jpg')"><div class="gl-card-tag">France</div></div>
+    <div class="gl-card-body">
+      <div class="gl-left">
+        <h4 class="gl-title">Marseille — Old Port Hotel</h4><p class="gl-sub">Historic port district</p>
+        <div class="gl-rating"><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">☆</span><span class="gl-star">☆</span><span class="gl-rating-count">(3.5)</span></div>
+        <div class="gl-sub">From <strong style="color:var(--accent)">€72</strong> / night</div>
+      </div>
+      <div class="gl-actions"><a href="Tours.html"><button class="gl-btn ghost">Details</button></a><button class="gl-btn-primary">Book</button></div>
+    </div>
+  </article>
+
+  <!-- ITALY (5) -->
+  <article class="gl-theme-card fade-up" data-country="italy" data-title="Rome — Colosseum Hotel" style="--d:220ms">
+    <div class="gl-card-visual" style="background-image:url('https://ik.imgkit.net/3vlqs5axxjf/external/ik-seo/https://www.cfmedia.vfmleonardo.com/imageRepo/6/0/82/846/92/2-002_O/Hotel-Palazzo-Manfredi-Exterior.jpg')"><div class="gl-card-tag">Italy</div></div>
+    <div class="gl-card-body">
+      <div class="gl-left">
+        <h4 class="gl-title">Rome — Colosseum Hotel</h4><p class="gl-sub">Steps from the Colosseum</p>
+        <div class="gl-rating"><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">☆</span><span class="gl-rating-count">(4.1)</span></div>
+        <div class="gl-sub">From <strong style="color:var(--accent)">€110</strong> / night</div>
+      </div>
+      <div class="gl-actions"><a href="Tours.html"><button class="gl-btn ghost">Details</button></a><button class="gl-btn-primary">Book</button></div>
+    </div>
+  </article>
+
+  <article class="gl-theme-card fade-up" data-country="italy" data-title="Venice — Canal View" style="--d:260ms">
+    <div class="gl-card-visual" style="background-image:url('assets/img/venice.jpg')"><div class="gl-card-tag">Italy</div></div>
+    <div class="gl-card-body">
+      <div class="gl-left">
+        <h4 class="gl-title">Venice — Canal View</h4><p class="gl-sub">Romantic canals</p>
+        <div class="gl-rating"><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">☆</span><span class="gl-star">☆</span><span class="gl-rating-count">(3.6)</span></div>
+        <div class="gl-sub">From <strong style="color:var(--accent)">€130</strong> / night</div>
+      </div>
+      <div class="gl-actions"><a href="Tours.html"><button class="gl-btn ghost">Details</button></a><button class="gl-btn-primary">Book</button></div>
+    </div>
+  </article>
+
+  <article class="gl-theme-card fade-up" data-country="italy" data-title="Florence — ArtStay" style="--d:300ms">
+    <div class="gl-card-visual" style="background-image:url('assets/img/florentsiya.jpg')"><div class="gl-card-tag">Italy</div></div>
+    <div class="gl-card-body">
+      <div class="gl-left">
+        <h4 class="gl-title">Florence — ArtStay</h4><p class="gl-sub">Museum district</p>
+        <div class="gl-rating"><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">☆</span><span class="gl-rating-count">(4.2)</span></div>
+        <div class="gl-sub">From <strong style="color:var(--accent)">€99</strong> / night</div>
+      </div>
+      <div class="gl-actions"><a href="Tours.html"><button class="gl-btn ghost">Details</button></a><button class="gl-btn-primary">Book</button></div>
+    </div>
+  </article>
+
+  <article class="gl-theme-card fade-up" data-country="italy" data-title="Milan — Design Hotel" style="--d:340ms">
+    <div class="gl-card-visual" style="background-image:url('https://avatars.mds.yandex.net/get-altay/13091609/2a0000018e943142bfc1ad8bf91e74a74c08/XXL_height')"><div class="gl-card-tag">Italy</div></div>
+    <div class="gl-card-body">
+      <div class="gl-left">
+        <h4 class="gl-title">Milan — Design Hotel</h4><p class="gl-sub">Fashion district</p>
+        <div class="gl-rating"><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">☆</span><span class="gl-star">☆</span><span class="gl-rating-count">(3.8)</span></div>
+        <div class="gl-sub">From <strong style="color:var(--accent)">€120</strong> / night</div>
+      </div>
+      <div class="gl-actions"><a href="Tours.html"><button class="gl-btn ghost">Details</button></a><button class="gl-btn-primary">Book</button></div>
+    </div>
+  </article>
+
+  <article class="gl-theme-card fade-up" data-country="italy" data-title="Naples — Bay Inn" style="--d:380ms">
+    <div class="gl-card-visual" style="background-image:url('assets/img/napales.jpg')"><div class="gl-card-tag">Italy</div></div>
+    <div class="gl-card-body">
+      <div class="gl-left">
+        <h4 class="gl-title">Naples — Bay Inn</h4><p class="gl-sub">Sea views & pizza scene</p>
+        <div class="gl-rating"><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">☆</span><span class="gl-star">☆</span><span class="gl-rating-count">(3.6)</span></div>
+        <div class="gl-sub">From <strong style="color:var(--accent)">€82</strong> / night</div>
+      </div>
+      <div class="gl-actions"><a href="Tours.html"><button class="gl-btn ghost">Details</button></a><button class="gl-btn-primary">Book</button></div>
+    </div>
+  </article>
+
+  <!-- SPAIN (5) -->
+  <article class="gl-theme-card fade-up" data-country="spain" data-title="Barcelona — Beachside" style="--d:420ms">
+    <div class="gl-card-visual" style="background-image:url('assets/img/Barcelona-nottomiss-beaches-01-INT.jpg')"><div class="gl-card-tag">Spain</div></div>
+    <div class="gl-card-body">
+      <div class="gl-left">
+        <h4 class="gl-title">Barcelona — Beachside</h4><p class="gl-sub">Walk to the beach</p>
+        <div class="gl-rating"><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">☆</span><span class="gl-rating-count">(4.3)</span></div>
+        <div class="gl-sub">From <strong style="color:var(--accent)">€95</strong> / night</div>
+      </div>
+      <div class="gl-actions"><a href="Tours.html"><button class="gl-btn ghost">Details</button></a><button class="gl-btn-primary">Book</button></div>
+    </div>
+  </article>
+
+  <article class="gl-theme-card fade-up" data-country="spain" data-title="Madrid — Centro Plaza" style="--d:460ms">
+    <div class="gl-card-visual" style="background-image:url('assets/img/Cortes\,_Madrid\,_Spain_-_panoramio_\(2\).jpg')"><div class="gl-card-tag">Spain</div></div>
+    <div class="gl-card-body">
+      <div class="gl-left">
+        <h4 class="gl-title">Madrid — Centro Plaza</h4><p class="gl-sub">City center & nightlife</p>
+        <div class="gl-rating"><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">☆</span><span class="gl-star">☆</span><span class="gl-rating-count">(3.7)</span></div>
+        <div class="gl-sub">From <strong style="color:var(--accent)">€85</strong> / night</div>
+      </div>
+      <div class="gl-actions"><a href="Tours.html"><button class="gl-btn ghost">Details</button></a><button class="gl-btn-primary">Book</button></div>
+    </div>
+  </article>
+
+  <article class="gl-theme-card fade-up" data-country="spain" data-title="Seville — Patio Inn" style="--d:500ms">
+    <div class="gl-card-visual" style="background-image:url('assets/img/seville.jpg')"><div class="gl-card-tag">Spain</div></div>
+    <div class="gl-card-body">
+      <div class="gl-left">
+        <h4 class="gl-title">Seville — Patio Inn</h4><p class="gl-sub">Historic center</p>
+        <div class="gl-rating"><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">☆</span><span class="gl-star">☆</span><span class="gl-rating-count">(3.8)</span></div>
+        <div class="gl-sub">From <strong style="color:var(--accent)">€72</strong> / night</div>
+      </div>
+      <div class="gl-actions"><a href="Tours.html"><button class="gl-btn ghost">Details</button></a><button class="gl-btn-primary">Book</button></div>
+    </div>
+  </article>
+
+  <article class="gl-theme-card fade-up" data-country="spain" data-title="Valencia — Old Town Suites" style="--d:540ms">
+    <div class="gl-card-visual" style="background-image:url('https://avatars.mds.yandex.net/get-altay/13063086/2a000001947f69ef5c69dbefca50a20b1953/orig')"><div class="gl-card-tag">Spain</div></div>
+    <div class="gl-card-body">
+      <div class="gl-left">
+        <h4 class="gl-title">Valencia — Old Town Suites</h4><p class="gl-sub">Arts & sciences nearby</p>
+        <div class="gl-rating"><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">☆</span><span class="gl-star">☆</span><span class="gl-rating-count">(3.9)</span></div>
+        <div class="gl-sub">From <strong style="color:var(--accent)">€68</strong> / night</div>
+      </div>
+      <div class="gl-actions"><a href="Tours.html"><button class="gl-btn ghost">Details</button></a><button class="gl-btn-primary">Book</button></div>
+    </div>
+  </article>
+
+  <article class="gl-theme-card fade-up" data-country="spain" data-title="Granada — Alhambra View" style="--d:580ms">
+    <div class="gl-card-visual" style="background-image:url('https://cdn.getyourguide.com/img/tour/4d9dcddd2b8d52f0.jpeg/148.jpg')"><div class="gl-card-tag">Spain</div></div>
+    <div class="gl-card-body">
+      <div class="gl-left">
+        <h4 class="gl-title">Granada — Alhambra View</h4><p class="gl-sub">Historic Alhambra nearby</p>
+        <div class="gl-rating"><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">☆</span><span class="gl-star">☆</span><span class="gl-rating-count">(3.8)</span></div>
+        <div class="gl-sub">From <strong style="color:var(--accent)">€70</strong> / night</div>
+      </div>
+      <div class="gl-actions"><a href="Tours.html"><button class="gl-btn ghost">Details</button></a><button class="gl-btn-primary">Book</button></div>
+    </div>
+  </article>
+
+  <!-- JAPAN (5) -->
+  <article class="gl-theme-card fade-up" data-country="japan" data-title="Tokyo — Shibuya Hotel" style="--d:620ms">
+    <div class="gl-card-visual" style="background-image:url('https://yandex-images.clstorage.net/qP5EN3135/6a07a5K1/71Te2UtTXvDtgGDVsngdxmtv5HFiXGufRWlzGCif9JU1fBPahwlixWoMK7iSufArY-z60VLWEXUc-oE44AAXRO5wv6mv8ju0qKQwkeY5mFYKCzX0Bk-oTAJ5Exn8HwWHgl4RCeTqBRLtK_x8Z6xlL8dIDvUEIOBxG42nWjBWI3f-hy_ff9d_oC8QEaZwHgyHu3llIuGvKG6B6vB7fn9GFkCcQduneHTxXhsOD1aeVAzGbt8EduNUkFoMljqAx2NW_EV8vB4FPbFu8KH2AG3NVQjbtqExHIlucbthiuw_ZuSx3wJ4lFvXEQ3pXw0GnGXPhVxtBNWh1fNZzKR646RTVhxWvXzOlg6SHdOC5oI__ARZW_cCIS1YvlKp4VhNTgfUkp4yGyd4hIHtSS7ths333MYNzbS1kdUDSe91OJGlktR8pv--P0UdYa2DEmbh7-x2WToG42GtCr2y2cIYXy8XhNLc04u3CGUgHikN3sc91C3kHN32lVOWoyuelTnhN1KHv0dO_i1H_iE-oIJmcbwPJxkIVwDyDxs8QZizmA99doYD_YHZBYlVAF47rm0l3vc9pjxtFCcxRQDYHJab8tZy5C5nT64eJVxTPLCD5uBNzeTo-eZyMiypjJCbg8hMHeSXQU4SmNfIdFFNGs-vdMylT-Vujyd3gTViOY6U-2DEsAe-J8_cPgT8s78ismTibE4lqItEg1B-yF7TG3AI_i0l9SO_YLvlCkVRP8seb2V8B062Lf8E95HkURrvdGvzBgIlDKWub_4mLoNvIdHFsQ3ORAqYROMz3QieUZgxOl6_l5ZQLZFbpImHsh_LPM2G3Mbt563fFufhlpMbvwZ6gIayZS91TEzdNo1iHqPQJZLNf7aIOWUh8b0I3IE4gxvevgY04s1jSLcKRIPdGD-89N8lXSY9TWbnATVxan1mqtCXoQQNF_8OTCUu0W0xE0XRXGyFuzmW8TI_OM4A6uJ7Hh7UE')"><div class="gl-card-tag">Japan</div></div>
+    <div class="gl-card-body">
+      <div class="gl-left">
+        <h4 class="gl-title">Tokyo — Shibuya Hotel</h4><p class="gl-sub">Near Shibuya Crossing</p>
+        <div class="gl-rating"><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-rating-count">(5.0)</span></div>
+        <div class="gl-sub">From <strong style="color:var(--accent)">¥12,500</strong> / night</div>
+      </div>
+      <div class="gl-actions"><a href="Tours.html"><button class="gl-btn ghost">Details</button></a><button class="gl-btn-primary">Book</button></div>
+    </div>
+  </article>
+
+  <article class="gl-theme-card fade-up" data-country="japan" data-title="Kyoto — Garden Ryokan" style="--d:660ms">
+    <div class="gl-card-visual" style="background-image:url('https://i.ytimg.com/vi/bd3IKNHQbas/maxresdefault.jpg')"><div class="gl-card-tag">Japan</div></div>
+    <div class="gl-card-body">
+      <div class="gl-left">
+        <h4 class="gl-title">Kyoto — Garden Ryokan</h4><p class="gl-sub">Traditional ryokan with garden</p>
+        <div class="gl-rating"><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">☆</span><span class="gl-rating-count">(4.4)</span></div>
+        <div class="gl-sub">From <strong style="color:var(--accent)">¥10,200</strong> / night</div>
+      </div>
+      <div class="gl-actions"><a href="Tours.html"><button class="gl-btn ghost">Details</button></a><button class="gl-btn-primary">Book</button></div>
+    </div>
+  </article>
+
+  <article class="gl-theme-card fade-up" data-country="japan" data-title="Osaka — City Hotel" style="--d:700ms">
+    <div class="gl-card-visual" style="background-image:url('https://avatars.mds.yandex.net/i?id=8348533631adc8e9b9e9f54aaedda03b2c3c28ef-5222483-images-thumbs&n=13')"><div class="gl-card-tag">Japan</div></div>
+    <div class="gl-card-body">
+      <div class="gl-left">
+        <h4 class="gl-title">Osaka — City Hotel</h4><p class="gl-sub">Food & nightlife district</p>
+        <div class="gl-rating"><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">☆</span><span class="gl-star">☆</span><span class="gl-rating-count">(3.9)</span></div>
+        <div class="gl-sub">From <strong style="color:var(--accent)">¥9,400</strong> / night</div>
+      </div>
+      <div class="gl-actions"><a href="Tours.html"><button class="gl-btn ghost">Details</button></a><button class="gl-btn-primary">Book</button></div>
+    </div>
+  </article>
+
+  <article class="gl-theme-card fade-up" data-country="japan" data-title="Hiroshima — Peace Hotel" style="--d:740ms">
+    <div class="gl-card-visual" style="background-image:url('https://yandex-images.clstorage.net/qP5EN3135/6a07a5bA/XgS__a-2j9VtQWHwctzt9moKgQGS7W8-VHkDDLlvoaHkOWNO8h3DpepcW53SyfUqFtn69GfmNBV5T6FtsECXcdsQuszbcvvE6JRVUeecbcY6K1TVo_yqnhGopyl8voF0lHkWKDTq5CJcq52_Zc4XjgbcD5QGV_VRWpwAWdLHQTZeZu6vvzVe0h3h8YUxzcx0yQn0cOOeSw1SmpDpLAzn9mO8wcn2KLTwHznsXNb-5f037j63B3EkoChftLiTRnBW7veujr33DbF8M7OUcC18JLl6NaJQPJiOgikx6dxddgfx_OE7B2v3UywaT7yFDLT_Z-wPdERDlqCLHTXbkIZCFo2Uno5d5MxxrKCAtwMOXzQ7KATzAbzZLZIY4Dn_T_bVUI2ACyQqxzCfORwsZazFH-e9nWcHEjYQ6y01K4Clk1T_lV8MPRSOs11zk0SzXs-0WPgUgQHdKMzSmLI6Hz_VlULskFtkaCagD0n9jZbM5iymTb6WJQMmUsvvdovi1HNVjwefX_71P_NPcXAEIH1ftMir99BB73kvQTqju-x-pBUSvvFZtUl08r3Iza3W3kWfRK6dhmcjlrB5jaUoEVZw95zmvzxv1T6jfBPSdiJtXjRZWjUTsB7IXYEZEQs9fZRFUd5jSPf657Nviez8xf8kXRW8z_QkcXSDKT3VSvDEcpcO9H3f_5W-0Vwycpah_2-2W3u20vBsaqzjS3DZfv1nhePuoiqVC5WQXUvd_Lcu9Z0EDG31dzIEoKktBHnTpZIHnTbP_U0X32KcEKCmcfwMFwgaNrNSf2rMgOiwGfx-JrdDfBBJ5plkcBzIHx-XLtc_56ysViayJLK5XXa70vXgFu62f71uxz1BvwADRwB-Dfcr2odB0N5LDkKIsFss3pSWw32B61R5lmMPS9wuVf3UTpWvT-bnIrbCub3VWaM3gMa-p2zcTKWOAy4ToPRz7M6XaEuUcuPeuN6BCoBJrQz18')"><div class="gl-card-tag">Japan</div></div>
+    <div class="gl-card-body">
+      <div class="gl-left">
+        <h4 class="gl-title">Hiroshima — Peace Hotel</h4><p class="gl-sub">Historical & cultural</p>
+        <div class="gl-rating"><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">☆</span><span class="gl-star">☆</span><span class="gl-rating-count">(3.8)</span></div>
+        <div class="gl-sub">From <strong style="color:var(--accent)">¥8,200</strong> / night</div>
+      </div>
+      <div class="gl-actions"><a href="Tours.html"><button class="gl-btn ghost">Details</button></a><button class="gl-btn-primary">Book</button></div>
+    </div>
+  </article>
+
+  <article class="gl-theme-card fade-up" data-country="japan" data-title="Sapporo — Snow Lodge" style="--d:780ms">
+    <div class="gl-card-visual" style="background-image:url('https://avatars.mds.yandex.net/i?id=5caa4f9f3638df28860748f52b4bf710f5487da0-5236166-images-thumbs&n=13')"><div class="gl-card-tag">Japan</div></div>
+    <div class="gl-card-body">
+      <div class="gl-left">
+        <h4 class="gl-title">Sapporo — Snow Lodge</h4><p class="gl-sub">Winter resort & festivals</p>
+        <div class="gl-rating"><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">☆</span><span class="gl-rating-count">(4.2)</span></div>
+        <div class="gl-sub">From <strong style="color:var(--accent)">¥11,000</strong> / night</div>
+      </div>
+      <div class="gl-actions"><a href="Tours.html"><button class="gl-btn ghost">Details</button></a><button class="gl-btn-primary">Book</button></div>
+    </div>
+  </article>
+
+  <!-- USA (5) -->
+  <article class="gl-theme-card fade-up" data-country="usa" data-title="New York — Manhattan Suites" style="--d:820ms">
+    <div class="gl-card-visual" style="background-image:url('https://avatars.mds.yandex.net/get-altay/14067398/2a00000191ca4f5903df55b56f1a7b5a6fd9/XXL_height')"><div class="gl-card-tag">USA</div></div>
+    <div class="gl-card-body">
+      <div class="gl-left">
+        <h4 class="gl-title">New York — Manhattan Suites</h4><p class="gl-sub">Central Manhattan</p>
+        <div class="gl-rating"><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">☆</span><span class="gl-rating-count">(4.2)</span></div>
+        <div class="gl-sub">From <strong style="color:var(--accent)">$179</strong> / night</div>
+      </div>
+      <div class="gl-actions"><a href="Tours.html"><button class="gl-btn ghost">Details</button></a><button class="gl-btn-primary">Book</button></div>
+    </div>
+  </article>
+
+  <article class="gl-theme-card fade-up" data-country="usa" data-title="San Francisco — Bay View" style="--d:860ms">
+    <div class="gl-card-visual" style="background-image:url('https://avatars.mds.yandex.net/i?id=853006fe3a71ece32b4f136dd41ab55d_l-5332707-images-thumbs&n=13')"><div class="gl-card-tag">USA</div></div>
+    <div class="gl-card-body">
+      <div class="gl-left">
+        <h4 class="gl-title">San Francisco — Bay View</h4><p class="gl-sub">Near Golden Gate</p>
+        <div class="gl-rating"><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">☆</span><span class="gl-star">☆</span><span class="gl-rating-count">(3.8)</span></div>
+        <div class="gl-sub">From <strong style="color:var(--accent)">$155</strong> / night</div>
+      </div>
+      <div class="gl-actions"><a href="Tours.html"><button class="gl-btn ghost">Details</button></a><button class="gl-btn-primary">Book</button></div>
+    </div>
+  </article>
+
+  <article class="gl-theme-card fade-up" data-country="usa" data-title="Miami — Oceanfront" style="--d:900ms">
+    <div class="gl-card-visual" style="background-image:url('https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1zJpsc.img?w=2048&h=1024&m=4&q=81')"><div class="gl-card-tag">USA</div></div>
+    <div class="gl-card-body">
+      <div class="gl-left">
+        <h4 class="gl-title">Miami — Oceanfront</h4><p class="gl-sub">Beach & nightlife</p>
+        <div class="gl-rating"><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">☆</span><span class="gl-rating-count">(4.1)</span></div>
+        <div class="gl-sub">From <strong style="color:var(--accent)">$140</strong> / night</div>
+      </div>
+      <div class="gl-actions"><a href="Tours.html"><button class="gl-btn ghost">Details</button></a><button class="gl-btn-primary">Book</button></div>
+    </div>
+  </article>
+
+  <article class="gl-theme-card fade-up" data-country="usa" data-title="Los Angeles — Sunset Hotel" style="--d:940ms">
+    <div class="gl-card-visual" style="background-image:url('https://i.pinimg.com/originals/1e/f1/0c/1ef10c412a0e359ef41afd17e6cec9b2.png')"><div class="gl-card-tag">USA</div></div>
+    <div class="gl-card-body">
+      <div class="gl-left">
+        <h4 class="gl-title">Los Angeles — Sunset Hotel</h4><p class="gl-sub">Close to beaches & studios</p>
+        <div class="gl-rating"><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">☆</span><span class="gl-star">☆</span><span class="gl-rating-count">(3.9)</span></div>
+        <div class="gl-sub">From <strong style="color:var(--accent)">$160</strong> / night</div>
+      </div>
+      <div class="gl-actions"><a href="Tours.html"><button class="gl-btn ghost">Details</button></a><button class="gl-btn-primary">Book</button></div>
+    </div>
+  </article>
+
+  <article class="gl-theme-card fade-up" data-country="usa" data-title="Chicago — Riverfront" style="--d:980ms">
+    <div class="gl-card-visual" style="background-image:url('https://i.pinimg.com/originals/6d/3d/e0/6d3de0a35aeaff00461112a85367ce21.png')"><div class="gl-card-tag">USA</div></div>
+    <div class="gl-card-body">
+      <div class="gl-left">
+        <h4 class="gl-title">Chicago — Riverfront</h4><p class="gl-sub">Architecture tours nearby</p>
+        <div class="gl-rating"><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">☆</span><span class="gl-star">☆</span><span class="gl-rating-count">(3.8)</span></div>
+        <div class="gl-sub">From <strong style="color:var(--accent)">$130</strong> / night</div>
+      </div>
+      <div class="gl-actions"><a href="Tours.html"><button class="gl-btn ghost">Details</button></a><button class="gl-btn-primary">Book</button></div>
+    </div>
+  </article>
+
+  <!-- TURKEY (5) -->
+  <article class="gl-theme-card fade-up" data-country="turkey" data-title="Istanbul — Bosporus View" style="--d:1020ms">
+    <div class="gl-card-visual" style="background-image:url('https://i.pinimg.com/originals/9c/34/d0/9c34d095cf909aa8687923b0bdefeb5f.jpg')"><div class="gl-card-tag">Turkey</div></div>
+    <div class="gl-card-body">
+      <div class="gl-left">
+        <h4 class="gl-title">Istanbul — Bosporus View</h4><p class="gl-sub">Historic Sultanahmet</p>
+        <div class="gl-rating"><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">☆</span><span class="gl-rating-count">(4.0)</span></div>
+        <div class="gl-sub">From <strong style="color:var(--accent)">€65</strong> / night</div>
+      </div>
+      <div class="gl-actions"><a href="Tours.html"><button class="gl-btn ghost">Details</button></a><button class="gl-btn primary">Book</button></div>
+    </div>
+  </article>
+
+  <article class="gl-theme-card fade-up" data-country="turkey" data-title="Antalya — Beach Resort" style="--d:1060ms">
+    <div class="gl-card-visual" style="background-image:url('https://static.tourvisor.ru/hotel_pics/verybig/4/belek-beach-102212493.jpg')"><div class="gl-card-tag">Turkey</div></div>
+    <div class="gl-card-body">
+      <div class="gl-left">
+        <h4 class="gl-title">Antalya — Beach Resort</h4><p class="gl-sub">Mediterranean coast</p>
+        <div class="gl-rating"><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">☆</span><span class="gl-star">☆</span><span class="gl-rating-count">(3.7)</span></div>
+        <div class="gl-sub">From <strong style="color:var(--accent)">€55</strong> / night</div>
+      </div>
+      <div class="gl-actions"><a href="Tours.html"><button class="gl-btn ghost">Details</button></a><button class="gl-btn-primary">Book</button></div>
+    </div>
+  </article>
+
+  <article class="gl-theme-card fade-up" data-country="turkey" data-title="Cappadocia — Cave Hotel" style="--d:1100ms">
+    <div class="gl-card-visual" style="background-image:url('https://yandex-images.clstorage.net/qP5EN3135/6a07a5K1/71Te2UtTXvDtgGDVsngdxmtv5HFiXGufRWlzGCif9JU1fBPahwlixWocCxjCiQArY-z60VLWEXUc-oE9QHBnUZ5A6smPwrth2LFFQbbZjVZ_XjB0Bkza7lH6YLt-fac2go6RaVX5ZiCfGT8ZFp3WnGLN_TYE0eQDOCykyjAWgkR_VH1t3sVNs3wAsebzj24FKftFghGOOd4DW6J5Lq_kpPNtIlmnilcSrjo-P8dspF_WLLy3NbFUkngNpghjdeOWPUU8jW6VPcC90gJEIAy-toj7tdOAf6ueI6lTOm0M14dQjXGr9ogHEJ_5fQ11bAcdV0-_dwfxN_FIDUYborUzBQ5mT65Nhb-SjINTxGGvrodZK5bBAK0K70KZcHtdb2SkAx2RC4doh0EN6j5c1dxnLVe_r1TWs0XwiY8m6-B3wtYdlf_-3QXcQpzxU6WQTu4HCyh2sSPtGI5SyTA5vP_01OK8YmukW8axLhscTcWeR-8UH80lNrI1Yknc5QpRN9DU_tVs3U0FTBF_oBOXwa19pRqphfBSbUjcM8vhGO6tRlXSnCJ5B-gkUg0LXm11fPWNx7w-pzUQJoNpv3QqUGfjtlynbs1Mhd3gvWPiZnDfvYaoGVTzYj0LvKHao6t97JQU880xWGYqdUBfeR0_l0-lPbfe3zU3cLSRq1zkatAVw5f8R-1ffQffwT6iohTSLt_UycsXc5H9uYxguMFaD8-m1sLNQ4m36mTw_XhOfOdsJS1m7fxU1-AnUxl-VuixpgO1Lnc9XB6mjKC-wwAH0k68dwkLlfDQzxke0tuyyP4v51UALmOJlUiHUDzbH_zHfjVdFC_9BKXxVNOpPnU4U4UgpY2WTN4fRq9gDzGCpvOMfhcJSUVQYu6ZH0N5ACgMPPTWwx-hWpY59VPfa95sVQ41vbfNjMbFIQTCul9XWuDHsbYuJT9M3Cbs8RwCsaYAXL2VOVvEggOOWb-RW_LKf04k8')"><div class="gl-card-tag">Turkey</div></div>
+    <div class="gl-card-body">
+      <div class="gl-left">
+        <h4 class="gl-title">Cappadocia — Cave Hotel</h4><p class="gl-sub">Hot air balloon views</p>
+        <div class="gl-rating"><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-rating-count">(5.0)</span></div>
+        <div class="gl-sub">From <strong style="color:var(--accent)">€98</strong> / night</div>
+      </div>
+      <div class="gl-actions"><a href="Tours.html"><button class="gl-btn ghost">Details</button></a><button class="gl-btn-primary">Book</button></div>
+    </div>
+  </article>
+
+  <article class="gl-theme-card fade-up" data-country="turkey" data-title="Izmir — Coastal Suites" style="--d:1140ms">
+    <div class="gl-card-visual" style="background-image:url('https://avatars.mds.yandex.net/get-altay/10350441/2a0000018df7e694eae446d1d2fc1cbe621a/orig')"><div class="gl-card-tag">Turkey</div></div>
+    <div class="gl-card-body">
+      <div class="gl-left">
+        <h4 class="gl-title">Izmir — Coastal Suites</h4><p class="gl-sub">Aegean coast</p>
+        <div class="gl-rating"><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">☆</span><span class="gl-star">☆</span><span class="gl-rating-count">(3.6)</span></div>
+        <div class="gl-sub">From <strong style="color:var(--accent)">€60</strong> / night</div>
+      </div>
+      <div class="gl-actions"><a href="Tours.html"><button class="gl-btn ghost">Details</button></a><button class="gl-btn-primary">Book</button></div>
+    </div>
+  </article>
+
+  <article class="gl-theme-card fade-up" data-country="turkey" data-title="Bodrum — Luxury Resort" style="--d:1180ms">
+    <div class="gl-card-visual" style="background-image:url('https://avatars.mds.yandex.net/get-altay/14784035/2a0000019768959849efd2d3a3fe61eb8fc4/orig')"><div class="gl-card-tag">Turkey</div></div>
+    <div class="gl-card-body">
+      <div class="gl-left">
+        <h4 class="gl-title">Bodrum — Luxury Resort</h4><p class="gl-sub">Yacht marinas & nightlife</p>
+        <div class="gl-rating"><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">☆</span><span class="gl-rating-count">(4.2)</span></div>
+        <div class="gl-sub">From <strong style="color:var(--accent)">€140</strong> / night</div>
+      </div>
+      <div class="gl-actions"><a href="Tours.html"><button class="gl-btn ghost">Details</button></a><button class="gl-btn-primary">Book</button></div>
+    </div>
+  </article>
+
+  <!-- UZBEKISTAN (5) -->
+  <article class="gl-theme-card fade-up" data-country="uzbekistan" data-title="Samarkand — Silk Hotel" style="--d:1220ms">
+    <div class="gl-card-visual" style="background-image:url('https://yandex-images.clstorage.net/qP5EN3135/6a07a5K1/71Te2UtTXvDtgGDVsngdxmtv5HFiXGufRWlzGCif9JU1fBPahwlixWocS6ii-eA7Y-z60VLWEXUc-rEIkDUCAa5Qr8yvt7t0GNQ1tMN52JOqDnDhVk-oTAJ5Exn8HwWHgl4RCeTqBRLtK_x8Z6xlL8dIDvUEIOBxG42nWjBWI3f-hy_ff9d_oC8QEaZwHgyHu3llIuGvKG6B6vB7fn9GFkCcQduneHTxXhsOD1aeVAzGbt8EduNUkFoMljqAx2NW_EV8vB4FPbFu8KH2AG3NVQjbtqExHIlucbthiuw_ZuSx3wJ4lFvXEQ3pXw0GnGXPhVxtBNWh1fNZzKR646RTVhxWvXzOlg6SHdOC5oI__ARZW_cCIS1YvlKp4VhNTgfUkp4yGyd4hIHtSS7ths333MYNzbS1kdUDSe91OJGlktR8pv--P0UdYa2DEmbh7-x2WToG42GtCr2y2cIYXy8XhNLc04u3CGUgHikN3sc91C3kHN32lVOWoyuelTnhN1KHv0dO_i1H_iE-oIJmcbwPJxkIVwDyDxs8QZizmA99doYD_YHZBYlVAF47rm0l3vc9pjxtFCcxRQDYHJab8tZy5C5nT64eJVxTPLCD5uBNzeTo-eZyMiypjJCbg8hMHeSXQU4SmNfIdFFNGs-vdMylT-Vujyd3gTViOY6U-2DEsAe-J8_cPgT8s78ismTibE4lqItEg1B-yF7TG3AI_i0l9SO_YLvlCkVRP8seb2V8B062Lf8E95HkURrvdGvzBgIlDKWub_4mLoNvIdHFsQ3ORAqYROMz3QieUZgxOl6_l5ZQLZFbpImHsh_LPM2G3Mbt563fFufhlpMbvwZ6gIayZS91TEzdNo1iHqPQJZLNf7aIOWUh8b0I3IE4gxvevgY04s1jSLcKRIPdGD-89N8lXSY9TWbnATVxan1mqtCXoQQNF_8OTCUu0W0xE0XRXGyFuzmW8TI_OM4A6uJ7Hh7UE')"><div class="gl-card-tag">Uzbekistan</div></div>
+    <div class="gl-card-body">
+      <div class="gl-left">
+        <h4 class="gl-title">Samarkand — Silk Hotel</h4><p class="gl-sub">Close to Registan</p>
+        <div class="gl-rating"><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">☆</span><span class="gl-rating-count">(4.1)</span></div>
+        <div class="gl-sub">From <strong style="color:var(--accent)">₸62</strong> / night</div>
+      </div>
+      <div class="gl-actions"><a href="Tours.html"><button class="gl-btn ghost">Details</button></a><button class="gl-btn-primary">Book</button></div>
+    </div>
+  </article>
+
+  <article class="gl-theme-card fade-up" data-country="uzbekistan" data-title="Bukhara — Old Town Inn" style="--d:1260ms">
+    <div class="gl-card-visual" style="background-image:url('https://avatars.mds.yandex.net/get-altay/239474/2a0000018603a18b28700bba990d7d75dc44/XXXL')"><div class="gl-card-tag">Uzbekistan</div></div>
+    <div class="gl-card-body">
+      <div class="gl-left">
+        <h4 class="gl-title">Bukhara — Old Town Inn</h4><p class="gl-sub">Historic sightseeing</p>
+        <div class="gl-rating"><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">☆</span><span class="gl-star">☆</span><span class="gl-rating-count">(3.6)</span></div>
+        <div class="gl-sub">From <strong style="color:var(--accent)">₸42</strong> / night</div>
+      </div>
+      <div class="gl-actions"><a href="Tours.html"><button class="gl-btn ghost">Details</button></a><button class="gl-btn-primary">Book</button></div>
+    </div>
+  </article>
+
+  <article class="gl-theme-card fade-up" data-country="uzbekistan" data-title="Tashkent — Metro Hotel" style="--d:1300ms">
+    <div class="gl-card-visual" style="background-image:url('https://avatars.mds.yandex.net/i?id=6e27d3171072646f380c0e6c45a1bda6_l-16445741-images-thumbs&n=13')"><div class="gl-card-tag">Uzbekistan</div></div>
+    <div class="gl-card-body">
+      <div class="gl-left">
+        <h4 class="gl-title">Tashkent — Metro Hotel</h4><p class="gl-sub">Modern city center</p>
+        <div class="gl-rating"><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">☆</span><span class="gl-star">☆</span><span class="gl-rating-count">(3.9)</span></div>
+        <div class="gl-sub">From <strong style="color:var(--accent)">₸55</strong> / night</div>
+      </div>
+      <div class="gl-actions"><button class="gl-btn ghost">Details</button><button class="gl-btn-primary">Book</button></div>
+    </div>
+  </article>
+
+  <article class="gl-theme-card fade-up" data-country="uzbekistan" data-title="Khiva — Silk Road Inn" style="--d:1340ms">
+    <div class="gl-card-visual" style="background-image:url('https://avatars.mds.yandex.net/get-altay/14814101/2a000001958c27a1396286a3731f0a825a35/orig')"><div class="gl-card-tag">Uzbekistan</div></div>
+    <div class="gl-card-body">
+      <div class="gl-left">
+        <h4 class="gl-title">Khiva — Silk Road Inn</h4><p class="gl-sub">Walled old town</p>
+        <div class="gl-rating"><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">☆</span><span class="gl-star">☆</span><span class="gl-rating-count">(3.5)</span></div>
+        <div class="gl-sub">From <strong style="color:var(--accent)">₸38</strong> / night</div>
+      </div>
+      <div class="gl-actions"><a href="Tours.html"><button class="gl-btn ghost">Details</button></a><button class="gl-btn-primary">Book</button></div>
+    </div>
+  </article>
+
+  <article class="gl-theme-card fade-up" data-country="uzbekistan" data-title="Nukus — Art Hotel" style="--d:1380ms">
+    <div class="gl-card-visual" style="background-image:url('https://yandex-images.clstorage.net/qP5EN3135/6a07a5bA/XgS__a-2j9VtQWHwctzt9moKgQGS7W8-VHkDDLkqxPRk2QY70h1zVSpMe4hyrNA6E8zK9ALzNFVpL7Fdg9XW4bsQysn6IiuVXQHw1OMdycdq2lUxU4hL3hCMI6y5erc3g74RODXr1KINy48N51zFPhItzoekJxVi6zz2qLMUUWQ85ex8n3bvQwygQifBvWyHCDvGcmG_i46i6qFbfK1W9UHuw3unmjcRPTn8PNVt5j80_D_1Z5P0I2oNlhgiVHBm_raPHU00_gLsEBJXsny-NKroRaLSHot-83tQyTyNpAQCrWBIhDnXQs9o_mzXXCV8Bk4_ViUSlyCqP9Z7QWRwhu13T83eB91xzzMC1eBN72Uqqeay489bXeH7gmhN7JQnQ50D-6dqR6JvGR7shs42P1fujzYVEmcwie6UCUCl8uYdNY08DRQuwZ-jgrYwXZ1lS1gH8mOdWL2R2MJ6LPzEZwF8k2vXi-ZRDzotrXbtxx1G_s0W11HHUvgOlXnSZaEl_ITNLg_3blK8M4ImY77MJXkJ5GHBjNlO0KlCKn6dxrYgLsHZVrvGER2Znk-VztdfZk4vpLWCZKF6DTdqM0XCtNyFnR1tVRxQrDICt5J8D9SIuJah4j5pn9OZEmkeD9f0k72ACxealwI8-Fweh5ylHDSsHPQF8gZA6A9X-CGHISScBe89TPX80z4DgLWz_86U-hpnw7Bfu9xTatLbLs61lmLPoznVq5dw7SmcDzc-pE933D90FSM1Y4nvx2vjNQOWHmRc_W4nzAM9YCHm0n-vNukaB6ATn3te0Cvge7x81uXwPkN4Vml0UO0LPuyX_wce9_wtZGVR92LZndYYY4VDtc6Gf95-hC1yv2HBxRLOXbRIO8Vic585jnCZwfu97XRXEMxQa9WqRZI-CE-elBy332duXWSF8hUTG_0GSHKWIpesNT1PbSeeAS2ioYaD3W6HSMgVofGvKw-i-KE7HT9Wo')"><div class="gl-card-tag">Uzbekistan</div></div>
+    <div class="gl-card-body">
+      <div class="gl-left">
+        <h4 class="gl-title">Nukus — Art Hotel</h4><p class="gl-sub">Museum & desert tours</p>
+        <div class="gl-rating"><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">★</span><span class="gl-star">☆</span><span class="gl-star">☆</span><span class="gl-rating-count">(3.4)</span></div>
+        <div class="gl-sub">From <strong style="color:var(--accent)">₸45</strong> / night</div>
+      </div>
+      <div class="gl-actions"><a href="Tours.html"><button class="gl-btn ghost">Details</button></a><button class="gl-btn-primary">Book</button></div>
+    </div>
+  </article>
+</div>
+
+
+  <section class="features-section" aria-label="Why choose us">
+  <div class="features-inner">
+    <h2 class="features-title">Globora Travel — your personal tour operator: relax, return, repeat</h2>
+
+    <div class="features-grid" role="list">
+      
+      <div class="feature fade-up" role="listitem" style="--d:0ms">
+        <div class="feature-icon" aria-hidden="true">
+          <img src="assets/img/number-30.png" alt="30 years in travel">
+        </div>
+        <p class="feature-title">30 years in travel</p>
+        <p class="feature-sub">Trusted experience</p>
+      </div>
+
+      <div class="feature fade-up" role="listitem" style="--d:80ms">
+        <div class="feature-icon">
+          <img src="assets/img/multiple-users-silhouette.png" alt="20M+ happy travelers">
+        </div>
+        <p class="feature-title">20M+ happy travelers</p>
+        <p class="feature-sub">Worldwide customers</p>
+      </div>
+
+      <div class="feature fade-up" role="listitem" style="--d:160ms">
+        <div class="feature-icon">
+          <img src="assets/img/home-icon-silhouette.png" alt="Thousands of stays">
+        </div>
+        <p class="feature-title">Thousands of stays</p>
+        <p class="feature-sub">Hotels & apartments</p>
+      </div>
+
+      <div class="feature fade-up" role="listitem" style="--d:240ms">
+        <div class="feature-icon">
+          <img src="assets/img/discount.png" alt="Pay with bonuses">
+        </div>
+        <p class="feature-title">Pay with bonuses</p>
+        <p class="feature-sub">Up to 100% with GloboraBonus</p>
+      </div>
+
+      <div class="feature fade-up" role="listitem" style="--d:320ms">
+        <div class="feature-icon">
+          <img src="assets/img/customer-review.png" alt="Elite Service">
+        </div>
+        <p class="feature-title">Elite Service</p>
+        <p class="feature-sub">Premium care</p>
+      </div>
+
+      <div class="feature fade-up" role="listitem" style="--d:400ms">
+        <div class="feature-icon">
+          <img src="assets/img/bonus.png" alt="Prepayment from 20%">
+        </div>
+        <p class="feature-title">Prepayment from 20%</p>
+        <p class="feature-sub">Flexible booking</p>
+      </div>
+
+    </div>
+
+    <div class="features-cta">
+      <a class="btn-features" href="#advantages">See all benefits</a>
+    </div>
+  </div>
+</section>
+<!-- ====== Catalog Section (English) — classes renamed to travel-* ====== -->
+<section id="catalog" class="travel-catalog-wrap">
+  <div class="travel-catalog-head">
+    <div>
+      <h2>Domestic Tourism is the New Trend</h2>
+      <div class="travel-catalog-caption">
+        Choose a destination and discover the best hotels
+      </div>
+    </div>
+
+    
+       
+   
+    </div>
+  </div>
+
+  
+
+  <!-- Cards grid -->
+  <div class="travel-cards-grid" role="list" aria-live="polite">
+
+    <!-- LEFT: Hero card (big). -->
+    <article class="travel-card travel-fade-up travel-hero" data-country="russia" data-title="Sochi — Top Hotels" style="--d:20ms">
+      <div class="travel-visual"
+           style="background-image: url('assets/img/sochi.jpg');">
+        <div class="travel-tag">Sochi</div>
+
+        <!-- Overlay content -->
+        <div class="travel-body">
+          <div class="travel-left">
+            <h3 class="travel-title">Most Popular Hotels in Sochi</h3>
+            <p class="travel-sub">Chosen by thousands of travelers every year</p>
+            <div class="travel-rating">
+              <span class="travel-star">★</span><span class="travel-star">★</span><span class="travel-star">★</span>
+              <span class="travel-star">★</span><span class="travel-star">☆</span>
+              <span class="travel-rating-count">(4.2)</span>
+            </div>
+          </div>
+
+          <div class="travel-actions">
+            <button class="travel-btn ghost" aria-label="Learn more">Learn more</button>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- RIGHT COLUMN wrapper -->
+    <div style="display:flex;flex-direction:column;gap:var(--card-gap); min-width:0;">
+
+      <!-- Top-right: wide card -->
+      <article class="travel-card travel-fade-up" data-country="russia" data-title="Velvet Season Resorts" style="--d:60ms">
+        <div class="travel-visual" style="background-image: url('assets/img/rusiyavelvet.jpg');">
+          <div class="travel-tag">Russia</div>
+
+          <div class="travel-body">
+            <div class="travel-left">
+              <h3 class="travel-title">Velvet Season on Russian Resorts</h3>
+              <p class="travel-sub">Mild weather, warm sea and lots of fruits</p>
+            </div>
+
+            <div class="travel-actions">
+              <button class="travel-btn ghost" aria-label="Learn more">Learn more</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Bottom: two small cards in a row -->
+      <div style="display:grid; grid-template-columns: 1fr 1fr; gap: var(--card-gap);">
+
+        <article class="travel-card travel-fade-up" data-country="russia" data-title="Premium Hotels" style="--d:100ms">
+          <div class="travel-visual" style="background-image: url('assets/img/hotelrussiya.jpg');">
+            <div class="travel-tag">Premium</div>
+
+            <div class="travel-body">
+              <div class="travel-left">
+                <h3 class="travel-title">Premium Hotels in Russia</h3>
+                <p class="travel-sub">For travelers who value comfort and style</p>
+              </div>
+
+              <div class="travel-actions">
+                <button class="travel-btn ghost" aria-label="Learn more">Learn more</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="travel-card travel-fade-up" data-country="russia" data-title="Excursions" style="--d:140ms">
+          <div class="travel-visual" style="background-image: url('assets/img/turiznrussiya.jpg');">
+            <div class="travel-tag">Tours</div>
+
+            <div class="travel-body">
+              <div class="travel-left">
+                <h3 class="travel-title">Excursion Tours Across Russia</h3>
+                <p class="travel-sub">Experiences you’ll never forget</p>
+              </div>
+
+              <div class="travel-actions">
+                <button class="travel-btn ghost" aria-label="Learn more">Learn more</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div> <!-- end bottom grid -->
+    </div> <!-- end right column wrapper -->
+
+  </div> 
+    <!-- CAROUSEL: обёрнут в контейнер .carousel-wrapper и получил animate-slide-up с задержкой -->
+  <div class="carousel-wrapper animate-slide-up delay-after-hero" role="region" aria-label="Featured tours carousel">
+    <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="3" aria-label="Slide 4"></button>
+<button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="4" aria-label="Slide 5"></button>
+<button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="5" aria-label="Slide 6"></button>
+      </div>
+
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="assets/img/ph7.jpg" class="d-block w-100" alt="Slide 1">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>First slide label</h5>
+            <p>Some representative placeholder content for the first slide.</p>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <img src="assets/img/ph8.jpg" class="d-block w-100" alt="Slide 2">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Second slide label</h5>
+            <p>Some representative placeholder content for the second slide.</p>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <img src="assets/img/ph9.jpg" class="d-block w-100" alt="Slide 3">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Third slide label</h5>
+            <p>Some representative placeholder content for the third slide.</p>
+          </div>
+        </div>
+     <div class="carousel-item">
+    <img src="assets/img/ph10.jpg" class="d-block w-100" alt="Slide 4">
+    <div class="carousel-caption d-none d-md-block">
+      <h5>Fourth slide label</h5>
+      <p>Exciting destinations await you.</p>
+    </div>
+  </div>
+
+  <div class="carousel-item">
+    <img src="assets/img/ph11.jpeg" class="d-block w-100" alt="Slide 5">
+    <div class="carousel-caption d-none d-md-block">
+      <h5>Fifth slide label</h5>
+      <p>Unforgettable travel experiences.</p>
+    </div>
+  </div>
+
+  <div class="carousel-item">
+    <img src="assets/img/ph12.jpg" class="d-block w-100" alt="Slide 6">
+    <div class="carousel-caption d-none d-md-block">
+      <h5>Sixth slide label</h5>
+      <p>Adventure starts here.</p>
+    </div>
+  </div>
+</div>
+
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </div>
+   </div>
+   <!-- end travel-cards-grid -->
+</section>
+<section class="qa-section" id="qa">
+  <div class="qa-inner">
+
+    <h2 class="qa-title">Questions & Answers</h2>
+    <p class="qa-sub">Browse common questions or ask your own 💬</p>
+
+    <!-- Часто задаваемые вопросы -->
+    <div class="faq-container">
+      <h3 class="faq-heading">Frequently Asked Questions</h3>
+
+      <div class="faq-item">
+        <button class="faq-question">How can I book a tour on Globora?</button>
+        <div class="faq-answer">
+          <p>You can easily book by selecting your desired country in the catalog and clicking the “Book Now” button.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">Can I cancel my reservation?</button>
+        <div class="faq-answer">
+          <p>Yes, cancellations are possible up to 48 hours before your trip. Contact our support for details.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">Is customer support available 24/7?</button>
+        <div class="faq-answer">
+          <p>Our support team works from 8:00 to 22:00 daily and replies within a few minutes during these hours.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Форма -->
+    <form class="qa-form" id="qaForm">
+      <h3 class="faq-heading">Ask Your Question</h3>
+      <input type="text" id="qaName" placeholder="Your name" required>
+      <textarea id="qaText" rows="4" placeholder="Type your question..." required></textarea>
+      <button type="submit" class="qa-btn">Send Question</button>
+    </form>
+
+    <!-- Список новых вопросов -->
+    <div class="qa-grid" id="qaGrid">
+      <!-- Вопросы от пользователей будут появляться здесь -->
+    </div>
+  </div>
+</section>
+
+<!-- ====== /Catalog Section (travel-* classes) ====== -->
+<section class="reviews-section" id="reviews">
+  <div class="reviews-inner">
+    <h2 class="reviews-title">Traveler Reviews</h2>
+    <p class="reviews-sub">Your stories inspire others to explore the world 🌍</p>
+
+    <div class="reviews-grid">
+      <div class="review-card fade-up">
+        <div class="review-header">
+          <img src="https://cdn.7days.ru/pic/a7b/1A1269A097B0670E4325899C005743C5/1497009/104.jpg" alt="avatar" class="review-avatar">
+          <div>
+            <h4 class="review-name">Alina</h4>
+            <div class="review-stars">★★★★★</div>
+          </div>
+        </div>
+        <p class="review-text">
+          My trip to Japan was absolutely unforgettable! Everything was perfectly organized and magical.
+        </p>
+      </div>
+
+      <div class="review-card fade-up" style="--d:200ms">
+        <div class="review-header">
+          <img src="https://www.kaluga-poisk.ru/system/Cover/images/000/322/074/big/otkazalas-otdyhat-so-svekrovyu_1693481987.jpg" alt="avatar" class="review-avatar">
+          <div>
+            <h4 class="review-name">Michael</h4>
+            <div class="review-stars">★★★★☆</div>
+          </div>
+        </div>
+        <p class="review-text">
+          Great support and friendly staff. Some places were crowded, but the overall experience was amazing!
+        </p>
+      </div>
+    </div>
+
+    <!-- === Review Form === -->
+    <form class="review-form" id="reviewForm">
+      <h3>Leave Your Review</h3>
+      <input type="text" id="reviewName" placeholder="Your name" required>
+      <textarea id="reviewText" rows="4" placeholder="Write your review..." required></textarea>
+
+      <div class="rating-select">
+        <label>Your rating:</label>
+        <div class="stars">
+          <span data-value="1">★</span>
+          <span data-value="2">★</span>
+          <span data-value="3">★</span>
+          <span data-value="4">★</span>
+          <span data-value="5">★</span>
+        </div>
+      </div>
+
+      <button type="submit" class="review-btn">Submit</button>
+    </form>
+  </div>
+</section>
+<footer class="globora-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+     
+      <h3>Globora  <img src="assets/img/earth.png" alt="Globora Logo" class="footer-logo"></h3>
+      <p>Explore. Connect. Experience the world.</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="#catalog">Destinations</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Contact</h4>
+      <p>Email: <a href="mailto:support@globora.com">support@globora.com</a></p>
+      <p>Phone: <a href="tel:+1234567890">+998 (88) 099-14-44</a></p>
+      <div class="socials">
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-telegram"></i></a>
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 <span>Globora</span>. Crafted with 💚 for curious travelers.</p>
+  </div>
+</footer>
+
+
+
+
+<script src="/assets/js/script.js"></script>
+  <scrip src="db.js"></script>   
+  
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign In — Globora Travel</title>
+  
+  <!-- Bootstrap -->
+  <link 
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" 
+    rel="stylesheet"
+  />
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="signin-body">
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <div class="nav-left">
+        <a href="index.html" class="nav-logo">
+          <img src="assets/img/earth.png" alt="Logo" class="logo-img" />
+          <span class="logo-text">Globora Travel</span>
+        </a>
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="Destinations.html">Destinations</a></li>
+        <li><a href="Tours.html">Tours</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="nav-controls">
+        <a href="signin.html" class="nav-register active">Sign In</a>
+        <a href="book.html" class="nav-cta">Book Now</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Sign In Section -->
+  <section class="signin-section">
+    <div class="signin-card fade-up">
+      <h2 class="signin-title">Welcome Back</h2>
+      <p class="signin-sub">Enter your name and code to continue your journey</p>
+
+      <form class="signin-form" id="signinForm">
+        <input type="text" id="name" placeholder="Name" required />
+        <input type="password" id="password" placeholder="Code" required />
+        <button type="submit" class="signin-btn">Sign In</button>
+      </form>
+
+      <div class="signin-footer">
+        <p>Authorized access only</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Simple JS -->
+     <script src="assets/js/script.js"></script>
+  <script src="signIn.js"></script>
+</body>
+</html>
+
+</html>

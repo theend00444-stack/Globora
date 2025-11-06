@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Globora Tours</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet"  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    
+</head>
+
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <div class="nav-left">
+        <a href="index.html" class="nav-logo">
+          <img src="assets/img/earth.png" alt="Logo" class="logo-img">
+          <span class="logo-text">Globora Travel</span>
+        </a>
+      </div>
+      <ul class="nav-links">
+        <li><a href="Destinations.html">Destinations</a></li>
+        <li><a href="Tours.html">Tours</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-controls">
+        <button class="lang-btn">EN</button>
+        <a href="book.html" class="nav-cta">Book Now</a>
+        <button class="nav-toggle" aria-label="Open menu">
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <header class="glt-hero">
+    <div class="glt-wrap">
+      <h1>Curated Tours — Find Your Next Adventure</h1>
+      <p>Search by category, duration, price or destination to discover the perfect trip.</p>
+    </div>
+  </header>
+
+  <div class="glt-controls">
+    <div style="display:flex;gap:12px;align-items:center" class="glt-left">
+      <input id="q" type="search" placeholder="Search: country, city, activity...">
+      <select id="destination">
+        <option value="all">All destinations</option>
+        <option value="Turkey">Turkey</option>
+        <option value="Maldives">Maldives</option>
+        <option value="Argentina">Argentina</option>
+        <option value="USA">USA</option>
+        <option value="Italy">Italy</option>
+        <option value="Bora Bora">Bora Bora</option>
+      </select>
+      <div class="glt-filters">
+        <input id="priceMin" type="number" placeholder="Min $" min="0" style="width:90px">
+        <input id="priceMax" type="number" placeholder="Max $" min="0" style="width:90px">
+        <input id="daysMin" type="number" placeholder="Min day" min="1" style="width:90px">
+        <input id="daysMax" type="number" placeholder="Max day" min="1" style="width:90px">
+      </div>
+    </div>
+
+    <div style="display:flex;align-items:center;gap:12px">
+      <select id="sort">
+        <option value="popular">Sort: Popular</option>
+        <option value="price_asc">Price: Low → High</option>
+        <option value="price_desc">Price: High → Low</option>
+        <option value="duration">Duration</option>
+      </select>
+      <div class="glt-chips" aria-hidden="false">
+        <button class="glt-chip glt-active" data-cat="all">All</button>
+        <button class="glt-chip" data-cat="beach">Beach</button>
+        <button class="glt-chip" data-cat="adventure">Adventure</button>
+        <button class="glt-chip" data-cat="culture">Culture</button>
+        <button class="glt-chip" data-cat="family">Family</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="glt-container">
+    <section id="list" class="glt-grid"></section>
+    <div id="nores" class="glt-empty" style="display:none">
+      No results — try changing your filters or search query.
+    </div>
+  </main>
+<footer class="globora-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+     
+      <h3>Globora  <img src="assets/img/earth.png" alt="Globora Logo" class="footer-logo"></h3>
+      <p>Explore. Connect. Experience the world.</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="#catalog">Destinations</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Contact</h4>
+      <p>Email: <a href="mailto:support@globora.com">support@globora.com</a></p>
+      <p>Phone: <a href="tel:+1234567890">+998 (88) 099-14-44</a></p>
+      <div class="socials">
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-telegram"></i></a>
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 <span>Globora</span>. Crafted with 💚 for curious travelers.</p>
+  </div>
+</footer>
+
+  <script>
+    const tours = [
+      {id:1,title:'Weekend in Istanbul',cat:'culture',days:3,price:199,loc:'Istanbul, Turkey',img:'https://avatars.mds.yandex.net/i?id=645ad6eff8793a6b8e64a46dd4e7c494f9da680b-12901607-images-thumbs&n=13',country:'Turkey'},
+      {id:2,title:'Maldives Beach Escape',cat:'beach',days:7,price:1299,loc:'Maldives',img:'https://avatars.mds.yandex.net/i?id=59877a2fe4a3092730af358963721291_l-16283092-images-thumbs&n=13',country:'Maldives'},
+      {id:3,title:'Hiking in Patagonia',cat:'adventure',days:10,price:1499,loc:'Patagonia, Argentina',img:'https://sayhueque.com/wp-content/uploads/2020/10/couple-walking-in-patagonia-e1604518115242.jpg',country:'Argentina'},
+      {id:4,title:'Family Trip to Disneyland',cat:'family',days:5,price:899,loc:'Orlando, USA',img:'https://avatars.mds.yandex.net/i?id=1f15b7e384d20390d153d669c1ad1b7bb18311c4-4988309-images-thumbs&n=13',country:'USA'},
+      {id:5,title:'Historic Rome & Vatican',cat:'culture',days:4,price:349,loc:'Rome, Italy',img:'https://yandex-images.clstorage.net/qP5EN3135/6a07a5bA/XgS__a-2j9VtQWHwctzt9moKgQGS7W8-VHkDDLkqsbQkuVNep1jmUB98Dr2iORAaE4y60SJGASUc-vHY0AUHJO4gr_yrcrv0uBS1oYY4LYb6S3WwRm1rT5FZsn0Mf1XBwUnWDvTrBCJtepxu1S73_Xdc_zQXgpCRKDwHrME38Ges5azdrPc8Eb4BUBXS7nwnSLhXEOMtCa4CGoBKzC_np0O-E9kVKcZyvzkOHzadxw8Ebc0FNIO2QNlOxBggdnFWzFU9nY31_kLdYIJXw6-clxjIJNExnqt9gcoz68zftjayLFP559iFMRwKLbzWzjVeBj3PNPfAhPLZ7YaZQ3WxZIw2Xq2NFe2DHbARZODcv7QISnbgYM8rPCLaAjoc_KS2YI0imNf7xAF_uQ7vRi6VL-a9nqbkg9VSaY22mbNlkrXORF9sD3Udwd9BwncTbO8kiCmm8BLPSs3DmoJoHxzUlSCfQ4iHu4bg7yl-Dufd9QzV_G6FFaHEQiutdNoTB-NVzzTNrFy2_HCfU8CUU__MtIi59RNDj3icIAkgeZ7vleSgzxHphWqnsr2b_z7HneevZh6NpgXj5PLJHxYJsPRhVm0nLIw_J9xxz2CiNiH93LUIKATRgH6JLVLJA8suPpbU8Ixxe5QoFCH8Sb4flo7GzqRPn_R3oLYQ-k-medIV81QNtT5O3Lec8b1Ag5bBfk6EiiolUkE--4-jq1Gq_H0WJzA-Qbr2SuVT33t8Lpb8Fx9kXi9WdvP1YNnPtqjhNpK0nSb8_P4FHpAOgKFE8a5N5yt5RNIgnOiPw8jyajz_lWYCntMIlTl3oj86_-x13Bc9xr2Pl9WidUDL38baIzfCxoxVfEy-Js5yLaOx5xDfz-bLWoRj0h5JrgEKkmp-LzXUIx7SmTeLl1AsKXwvRB7EPrfPjHRlY-XSu98mecFGAKZcBW1f3wSswW8yokSjrF0lqxkVcOEtSV3RyRBabK7ns',country:'Italy'},
+      {id:6,title:'Snorkel in Bora Bora',cat:'beach',days:6,price:1599,loc:'Bora Bora',img:'https://i.pinimg.com/originals/9c/3c/63/9c3c633c0717570ffcfb91f3d7264303.jpg',country:'Bora Bora'}
+    ];
+
+    const list = document.getElementById('list');
+    const q = document.getElementById('q');
+    const chips = document.querySelectorAll('.glt-chip');
+    const sort = document.getElementById('sort');
+    const nores = document.getElementById('nores');
+    const dest = document.getElementById('destination');
+    const priceMin = document.getElementById('priceMin');
+    const priceMax = document.getElementById('priceMax');
+    const daysMin = document.getElementById('daysMin');
+    const daysMax = document.getElementById('daysMax');
+
+    function render(items){
+      list.innerHTML = '';
+      if(!items.length){ nores.style.display = 'block'; return }
+      nores.style.display = 'none';
+      items.forEach(t=>{
+        const el = document.createElement('article'); 
+        el.className = 'glt-card';
+        el.dataset.id = t.id;
+        el.innerHTML = `
+          <div class="glt-media" style="background-image:url('${t.img}')"></div>
+          <div class="glt-body">
+            <div style="display:flex;align-items:center;gap:8px">
+              <h3>${t.title}</h3>
+              <div class="glt-tags"><div class="glt-badge">${t.cat}</div></div>
+            </div>
+            <div class="glt-meta">
+              <div>${t.loc}</div>
+              <div class="glt-meta-right">${t.days} days</div>
+            </div>
+            <div class="glt-price-row">
+              <div class="glt-price">$${t.price}</div>
+              <button class="glt-btn" id="book"  onclick="book(${t.id})">Book</button>
+            </div>
+          </div>`;
+        list.appendChild(el);
+      });
+    }
+  document.addEventListener('DOMContentLoaded', () => {
+  const bookBtn = document.querySelector('#book'); // <-- нужно было добавить это
+
+  if (bookBtn) {
+    bookBtn.addEventListener('click', (e) => {
+      e.preventDefault(); // чтобы не срабатывала стандартная ссылка
+      
+      const currentUser = JSON.parse(localStorage.getItem('currentUser'));
+      
+      if (currentUser) {
+        // Пользователь вошёл — переходим на страницу бронирования
+        window.location.href = 'book.html';
+      } else {
+        // Не вошёл — отправляем на страницу входа
+        alert('Please sign in to book your trip.');
+        window.location.href = 'signin.html';
+      }
+    });
+  }
+});
+    function book(id){
+      const t = tours.find(x=>x.id===id);
+      alert('Booking: '+t.title+' — price $'+t.price);
+    }
+
+    function applyFilters(){
+      const qv = q.value.trim().toLowerCase();
+      const active = document.querySelector('.glt-chip.glt-active').dataset.cat;
+      const destVal = dest.value;
+      const pMin = Number(priceMin.value) || 0;
+      const pMax = Number(priceMax.value) || Infinity;
+      const dMin = Number(daysMin.value) || 0;
+      const dMax = Number(daysMax.value) || Infinity;
+
+      let visibleCount = 0;
+
+      document.querySelectorAll('.glt-card').forEach(card => {
+        const id = Number(card.dataset.id);
+        const t = tours.find(x => x.id === id);
+
+        const matchQuery = !qv || (t.title+" "+t.loc+" "+t.cat).toLowerCase().includes(qv);
+        const matchCat = active === 'all' || t.cat === active;
+        const matchDest = destVal === 'all' || t.country === destVal;
+        const matchPrice = t.price >= pMin && t.price <= pMax;
+        const matchDays = t.days >= dMin && t.days <= dMax;
+
+        const isVisible = matchQuery && matchCat && matchDest && matchPrice && matchDays;
+
+        card.style.display = isVisible ? '' : 'none';
+        if(isVisible) visibleCount++;
+      });
+
+      nores.style.display = visibleCount ? 'none' : 'block';
+    }
+
+    // init
+    render(tours);
+    q.addEventListener('input', ()=>applyFilters());
+    dest.addEventListener('change', ()=>applyFilters());
+    priceMin.addEventListener('input', ()=>applyFilters());
+    priceMax.addEventListener('input', ()=>applyFilters());
+    daysMin.addEventListener('input', ()=>applyFilters());
+    daysMax.addEventListener('input', ()=>applyFilters());
+    sort.addEventListener('change', ()=>applyFilters());
+    chips.forEach(c=>c.addEventListener('click', e=>{
+      chips.forEach(x=>x.classList.remove('glt-active'));
+      e.currentTarget.classList.add('glt-active');
+      applyFilters();
+    }));
+  </script>
+</body>
+</html>
